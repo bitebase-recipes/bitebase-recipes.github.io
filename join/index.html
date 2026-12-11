@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<!-- הצטרפות קלה לספר משפחתי: הקוד בקישור, אחרי # — לא נשלח לשום שרת. הדף לא פונה לרשת (בלי connect-src). -->
+<meta http-equiv="Content-Security-Policy"
+  content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>הזמנה לספר משפחתי — BiteBase</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="join.css">
+<script src="join.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <img src="../assets/logo.png" alt="">
+    <a class="name" href="../">BiteBase</a>
+    <nav>
+      <a href="../privacy/">מדיניות פרטיות</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>הזמנה לספר משפחתי</h1>
+    <p class="lead" id="who">בן משפחה הזמין אותך לספר מתכונים משותף ב-BiteBase.</p>
+
+    <div id="ok" hidden>
+      <div class="box step">
+        <h2>1. פתח את ההזמנה בתוכנה</h2>
+        <p><a class="btn" id="open" href="#">פתח ב-BiteBase</a></p>
+        <p class="muted">אם הדפדפן שואל אם לפתוח את BiteBase — אשר. התוכנה תיפתח במסך ההצטרפות, ושום דבר לא נכנס בלי שתאשר שם.</p>
+      </div>
+
+      <div class="box step">
+        <h2>2. לא נפתח? (למשל בגרסה הניידת)</h2>
+        <p><button type="button" class="btn ghost" id="copy">העתק קוד</button> <span id="copied" class="muted" role="status"></span></p>
+        <p class="muted">אחר כך פתח את BiteBase ← "ספר משפחתי". התוכנה תמצא את ההזמנה לבד (או לחץ "הצטרף לספר" והדבק).</p>
+        <textarea id="code" rows="3" readonly dir="ltr" aria-label="קוד ההצטרפות"></textarea>
+      </div>
+
+      <p class="muted">המתכונים הפרטיים שלך לא עוברים לשום מקום. ההזמנה נמצאת רק בתוך הקישור, והדף הזה לא שולח אותה לשום מקום.</p>
+    </div>
+
+    <div id="bad" class="box" hidden>
+      <p><strong>הקישור לא שלם.</strong> בקש מבן המשפחה לשלוח את ההזמנה שוב, או העתק את כל ההודעה והדבק אותה ב-BiteBase ← "ספר משפחתי" ← "הצטרף לספר".</p>
+    </div>
+
+    <noscript><p>כדי לפתוח את ההזמנה צריך להפעיל JavaScript בדפדפן. אפשר גם להעתיק את כל ההודעה ולהדביק אותה ב-BiteBase ← "ספר משפחתי" ← "הצטרף לספר".</p></noscript>
+  </main>
+
+  <footer class="site">
+    <span>BiteBase</span>
+    <a href="../privacy/">מדיניות פרטיות</a>
+  </footer>
+</div>
+</body>
+</html>

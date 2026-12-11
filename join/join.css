@@ -1,0 +1,14 @@
+/* הצטרפות לספר משפחתי — משלים את ../assets/style.css */
+.step h2 { margin-top: .8em; font-size: 1.1rem; }
+.btn {
+  display: inline-block; background: var(--copper); color: #fff; border: 1px solid var(--copper);
+  border-radius: 8px; padding: 10px 22px; font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.btn:hover { background: var(--copper-dark); border-color: var(--copper-dark); color: #fff; }
+.btn.ghost { background: #fff; color: var(--copper-dark); }
+.btn.ghost:hover { background: #f3e8de; color: var(--copper-dark); }
+.btn:focus-visible { outline: 3px solid #e2b48f; outline-offset: 2px; }
+textarea {
+  width: 100%; margin: 0 0 12px; padding: 8px; border: 1px solid var(--line); border-radius: 6px;
+  font: .8rem Consolas, monospace; color: var(--muted); background: #fdfaf7; resize: vertical; word-break: break-all;
+}
